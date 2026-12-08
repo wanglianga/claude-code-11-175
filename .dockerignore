@@ -1,0 +1,13 @@
+node_modules/
+fixture/
+records/har/
+records/traces/
+records/screenshots/
+records/downloads/
+records/*.log
+records/traffic.json
+records/traffic-summary.json
+records/state.json
+.git/
+*.pyc
+__pycache__/

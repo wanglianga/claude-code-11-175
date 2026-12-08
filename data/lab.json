@@ -1,0 +1,33 @@
+{
+  "delay_ms": {
+    "/api/inbox/A": 120,
+    "/api/inbox/B": 80,
+    "/api/mail/A/1": 420,
+    "/api/mail/A/2": 150,
+    "/api/mail/B/1": 80,
+    "/api/mail/B/2": 80
+  },
+  "accounts": {
+    "A": {"name": "客服甲", "address": "agent-a@example.test"},
+    "B": {"name": "客服乙", "address": "agent-b@example.test"},
+    "from": {"name": "客户箱", "address": "customer@example.test"},
+    "bcc": {"name": "密送箱", "address": "audit-bcc@example.test"}
+  },
+  "origin": {
+    "id": "C1",
+    "from": "from",
+    "to": ["A", "B"],
+    "bcc": ["bcc"],
+    "subject": "补寄申请"
+  },
+  "mailboxes": {
+    "A": [
+      {"n": 1, "id": "A1", "file": "A1.json", "attachment": "A1.txt"},
+      {"n": 2, "id": "A2", "file": "A2.json", "attachment": "A2.txt"}
+    ],
+    "B": [
+      {"n": 1, "id": "B1", "file": "B1.json", "attachment": "B1.txt"},
+      {"n": 2, "id": "B2", "file": "B2.json", "attachment": "B2.txt"}
+    ]
+  }
+}
